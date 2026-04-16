@@ -1,0 +1,283 @@
+/* Reset Básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background-color: #0a0a0a;
+    color: #e0e0e0;
+    line-height: 1.6;
+}
+
+/* Cabeçalho */
+.topo-site {
+    background-color: #000000;
+    border-bottom: 2px solid #8b0000; /* Vermelho escuro */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.marca {
+    display: flex;
+    align-items: center;
+    gap: 10vh;
+    background-image: url(assets/logo\ oficial\ berserk.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+
+.icone-logo {
+    font-size: 30px;
+}
+
+.nome-clube {
+    font-size: 22px;
+    font-weight: bold;
+    color: #fff;
+    text-transform: uppercase;
+    line-height: 1.1;
+}
+
+.btn-menu {
+    background: none;
+    border: none;
+    color: #fff;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* Banner Principal */
+.destaque-visual {
+    height: 80vh;
+    /* Alterado para 'contain' e adicionado cor de fundo preta */
+    background: #000 url(assets/logo\ oficial\ berserk.jpg) center/contain no-repeat;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.camada-escura {
+  
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.camada-escura h2 {
+    color: #fff;
+    font-size: 3rem;
+    text-transform: uppercase;
+    text-align: center;
+    text-shadow: 2px 2px 5px #000;
+}
+
+.indicador-rolagem {
+    position: absolute;
+    bottom: 20px;
+    color: #8b0000;
+    font-size: 40px;
+    text-decoration: none;
+    font-weight: bold;
+    animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+    40% { transform: translateY(-20px); }
+    60% { transform: translateY(-10px); }
+}
+
+/* Seções Gerais */
+section {
+    padding: 60px 20px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+h2 {
+    color: #8b0000;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    font-size: 28px;
+    text-align: center;
+}
+
+.linha-divisoria {
+    height: 2px;
+    background-color: #333;
+    width: 100px;
+    margin: 20px auto 40px auto;
+}
+
+/* Nossa História & Código */
+.secao-historia p, .codigo-conduta p {
+    font-size: 18px;
+    text-align: justify;
+    margin-bottom: 15px;
+}
+
+.codigo-conduta ul {
+    margin: 15px 0 30px 40px;
+}
+
+.codigo-conduta li {
+    margin-bottom: 10px;
+    font-size: 17px;
+}
+
+.bloco-brasao {
+    background-color: #151515;
+    padding: 20px;
+    border-left: 4px solid #8b0000;
+    margin-bottom: 20px;
+}
+
+.significado {
+    color: #ff4c4c;
+    margin-top: 10px;
+}
+
+/* Mural de Imagens */
+.mural-imagens {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    max-width: 1200px;
+}
+
+.card-foto {
+    background-color: #222;
+    width: 300px;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid #444;
+    color: #777;
+    transition: 0.3s;
+}
+
+.card-foto:hover {
+    border-color: #8b0000;
+    transform: scale(1.02);
+}
+
+/* Formulário de Contato */
+.secao-contato p {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.formulario-recrutamento {
+    background-color: #111;
+    padding: 30px;
+    border-radius: 5px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.5);
+}
+
+.grupo-input {
+    margin-bottom: 20px;
+}
+
+.grupo-input label {
+    display: block;
+    margin-bottom: 8px;
+    color: #aaa;
+}
+
+.grupo-input input, .grupo-input textarea {
+    width: 100%;
+    padding: 12px;
+    background-color: #222;
+    border: 1px solid #333;
+    color: #fff;
+    border-radius: 4px;
+}
+
+.grupo-input input:focus, .grupo-input textarea:focus {
+    outline: none;
+    border-color: #8b0000;
+}
+
+.btn-acao {
+    width: 100%;
+    background-color: #8b0000;
+    color: #fff;
+    padding: 15px;
+    border: none;
+    font-size: 18px;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: background 0.3s;
+}
+
+.btn-acao:hover {
+    background-color: #660000;
+}
+
+/* Rodapé */
+.rodape-site {
+    background-color: #050505;
+    border-top: 1px solid #222;
+    padding: 40px 20px 20px 20px;
+    margin-top: 40px;
+}
+
+.colunas-rodape {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    max-width: 1200px;
+    margin: 0 auto 30px auto;
+    gap: 30px;
+}
+
+.coluna h3 {
+    color: #8b0000;
+    margin-bottom: 15px;
+}
+
+.links-rodape {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.links-rodape a {
+    color: #aaa;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.links-rodape a:hover {
+    color: #fff;
+}
+
+.info-contato p {
+    color: #aaa;
+    margin-bottom: 5px;
+}
+
+.direitos {
+    text-align: center;
+    color: #555;
+    font-size: 14px;
+    border-top: 1px solid #111;
+    padding-top: 20px;
+}
